@@ -1,0 +1,18 @@
+{
+  "gas": {
+    "preview": {"domain": {"resolution_max": 32, "use_noise": false, "timesteps_max": 4},
+                "render": {"width": 480, "height": 270, "samples": 16}},
+    "draft":   {"domain": {"resolution_max": 64, "use_noise": false, "timesteps_max": 4},
+                "render": {"width": 960, "height": 540, "samples": 48}},
+    "final":   {"domain": {"resolution_max": 128, "use_noise": true, "noise_scale": 2, "noise_strength": 1.0, "timesteps_max": 6},
+                "render": {"width": 1920, "height": 1080, "samples": 128}}
+  },
+  "liquid": {
+    "preview": {"domain": {"resolution_max": 32, "use_mesh": true, "mesh_scale": 1, "timesteps_max": 4},
+                "render": {"width": 480, "height": 270, "samples": 16}},
+    "draft":   {"domain": {"resolution_max": 64, "use_mesh": true, "mesh_scale": 2, "timesteps_max": 4},
+                "render": {"width": 960, "height": 540, "samples": 48}},
+    "final":   {"domain": {"resolution_max": 160, "use_mesh": true, "mesh_scale": 2, "timesteps_max": 8},
+                "render": {"width": 1920, "height": 1080, "samples": 192}}
+  }
+}

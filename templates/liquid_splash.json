@@ -1,0 +1,21 @@
+{
+  "name": "liquid_splash",
+  "type": "LIQUID",
+  "fps": 24,
+  "frames": [1, 14],
+  "domain": {
+    "size": [1.0, 1.0, 1.0],
+    "location": [0, 0, 0.5],
+    "settings": {"simulation_method": "FLIP", "flip_ratio": 0.97, "particle_radius": 1.0, "mesh_particle_radius": 2.0}
+  },
+  "flows": [
+    {"name": "pool", "shape": "cube", "size": [0.96, 0.96, 0.18], "location": [0, 0, 0.11],
+     "settings": {"flow_type": "LIQUID", "flow_behavior": "GEOMETRY", "surface_distance": 0.0}},
+    {"name": "drop", "shape": "sphere", "size": [0.26, 0.26, 0.26], "location": [0, 0, 0.72],
+     "settings": {"flow_type": "LIQUID", "flow_behavior": "GEOMETRY", "surface_distance": 0.0,
+                  "use_initial_velocity": true, "velocity_coord": [0, 0, -1.5]}}
+  ],
+  "effectors": [],
+  "camera": {"location": [1.55, -2.2, 1.35], "target": [0, 0, 0.27], "lens": 60},
+  "look": {"color": [0.55, 0.8, 0.9], "roughness": 0.02, "ior": 1.333}
+}

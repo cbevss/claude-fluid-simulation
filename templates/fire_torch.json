@@ -1,0 +1,20 @@
+{
+  "name": "fire_torch",
+  "type": "GAS",
+  "fps": 24,
+  "frames": [1, 32],
+  "domain": {
+    "size": [1.2, 1.2, 1.8],
+    "location": [0, 0, 0.9],
+    "settings": {"vorticity": 0.1, "flame_vorticity": 0.6, "burning_rate": 2.2, "flame_smoke": 0.6,
+                 "use_dissolve_smoke": true, "dissolve_speed": 30}
+  },
+  "flows": [
+    {"name": "burner", "shape": "cylinder", "size": [0.3, 0.3, 0.12], "location": [0, 0, 0.18],
+     "settings": {"flow_type": "BOTH", "flow_behavior": "INFLOW", "fuel_amount": 0.7, "density": 0.4,
+                  "temperature": 1.0, "subframes": 1, "surface_distance": 1.0, "volume_density": 1.0}}
+  ],
+  "effectors": [],
+  "camera": {"location": [0, -5.6, 1.0], "target": [0, 0, 0.8], "lens": 65},
+  "look": {"color": [0.25, 0.25, 0.25], "density": 6.0, "anisotropy": 0.2, "flame_strength": 3.0}
+}

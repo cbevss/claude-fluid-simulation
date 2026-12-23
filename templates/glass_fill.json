@@ -1,0 +1,24 @@
+{
+  "name": "glass_fill",
+  "type": "LIQUID",
+  "fps": 24,
+  "frames": [1, 30],
+  "domain": {
+    "size": [0.13, 0.13, 0.2],
+    "location": [0, 0, 0.1],
+    "settings": {"simulation_method": "APIC", "particle_radius": 1.0, "mesh_particle_radius": 2.0,
+                 "timesteps_max": 8, "use_collision_border_top": false}
+  },
+  "flows": [
+    {"name": "stream", "shape": "cylinder", "size": [0.02, 0.02, 0.014], "location": [0.008, 0, 0.18],
+     "settings": {"flow_type": "LIQUID", "flow_behavior": "INFLOW", "surface_distance": 0.0,
+                  "use_initial_velocity": true, "velocity_coord": [0, 0, -0.8], "subframes": 2},
+     "keyframes": {"use_inflow": [[1, true], [10, true], [11, false]]}}
+  ],
+  "effectors": [
+    {"name": "glass", "shape": "cup", "size": [0.08, 0.08, 0.12], "wall": 0.0068, "location": [0, 0, 0.068],
+     "material": "glass", "settings": {}}
+  ],
+  "camera": {"location": [0.0, -0.62, 0.2], "target": [0, 0, 0.095], "lens": 70},
+  "look": {"color": [0.85, 0.95, 1.0], "roughness": 0.0, "ior": 1.333}
+}

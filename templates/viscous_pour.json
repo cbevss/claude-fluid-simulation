@@ -1,0 +1,23 @@
+{
+  "name": "viscous_pour",
+  "type": "LIQUID",
+  "fps": 24,
+  "frames": [1, 30],
+  "domain": {
+    "size": [0.3, 0.3, 0.3],
+    "location": [0, 0, 0.15],
+    "settings": {"simulation_method": "APIC", "use_diffusion": true, "viscosity_base": 2.0, "viscosity_exponent": 3,
+                 "surface_tension": 0.0, "use_viscosity": true, "viscosity_value": 0.3,
+                 "particle_radius": 1.4, "mesh_particle_radius": 2.2, "use_collision_border_top": false}
+  },
+  "flows": [
+    {"name": "nozzle", "shape": "cylinder", "size": [0.04, 0.04, 0.03], "location": [0, 0, 0.255],
+     "settings": {"flow_type": "LIQUID", "flow_behavior": "INFLOW", "surface_distance": 0.0,
+                  "use_initial_velocity": true, "velocity_coord": [0, 0, -0.5], "subframes": 2}}
+  ],
+  "effectors": [
+    {"name": "plinth", "shape": "cylinder", "size": [0.12, 0.12, 0.08], "location": [0, 0, 0.045], "settings": {}}
+  ],
+  "camera": {"location": [0.45, -0.66, 0.38], "target": [0, 0, 0.11], "lens": 65},
+  "look": {"color": [0.95, 0.52, 0.07], "roughness": 0.08, "ior": 1.49}
+}

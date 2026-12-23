@@ -1,0 +1,137 @@
+{
+  "measured_on": "Blender 5.3.1, Windows 11, CPU, 4 threads, smoke_plume and liquid_splash templates, 12 frames",
+  "gas": {
+    "process_base_bytes": 209822875,
+    "base_bytes_per_cell": 381.3,
+    "disk_bytes_per_cell_frame": 0.34
+  },
+  "liquid": {
+    "process_base_bytes": 246303092,
+    "base_bytes_per_cell": 509.2,
+    "disk_bytes_per_cell_frame": 3.75
+  },
+  "gas_noise": {
+    "bytes_per_upres_cell": 73.1,
+    "fixed_bytes": 37400735,
+    "disk_bytes_per_upres_cell_frame": 0.76
+  },
+  "liquid_mesh": {
+    "bytes_per_upres_cell": 54.4,
+    "fixed_bytes": 40890874,
+    "disk_bytes_per_upres_cell_frame": 0.62
+  },
+  "samples": {
+    "gas": [
+      {
+        "resolution": 96,
+        "cells": 393216,
+        "peak_memory": 360206336,
+        "cache_bytes": 2312745,
+        "frames": 12,
+        "bake": {
+          "data_s": 4.25
+        }
+      },
+      {
+        "resolution": 128,
+        "cells": 924800,
+        "peak_memory": 561754112,
+        "cache_bytes": 4706086,
+        "frames": 12,
+        "bake": {
+          "data_s": 13.14
+        }
+      },
+      {
+        "resolution": 160,
+        "cells": 1831840,
+        "peak_memory": 908587008,
+        "cache_bytes": 7518605,
+        "frames": 12,
+        "bake": {
+          "data_s": 36.79
+        }
+      }
+    ],
+    "liquid": [
+      {
+        "resolution": 64,
+        "cells": 262144,
+        "peak_memory": 394268672,
+        "cache_bytes": 20101745,
+        "frames": 12,
+        "bake": {
+          "data_s": 6.51
+        }
+      },
+      {
+        "resolution": 96,
+        "cells": 884736,
+        "peak_memory": 674869248,
+        "cache_bytes": 49577445,
+        "frames": 12,
+        "bake": {
+          "data_s": 26.51
+        }
+      },
+      {
+        "resolution": 128,
+        "cells": 2097152,
+        "peak_memory": 1321574400,
+        "cache_bytes": 94462388,
+        "frames": 12,
+        "bake": {
+          "data_s": 83.36
+        }
+      }
+    ],
+    "gas_noise": [
+      {
+        "resolution": 64,
+        "cells": 118336,
+        "peak_memory": 361594880,
+        "cache_bytes": 12854702,
+        "frames": 12,
+        "bake": {
+          "data_s": 3.1,
+          "noise_s": 4.3
+        }
+      },
+      {
+        "resolution": 128,
+        "cells": 924800,
+        "peak_memory": 1141039104,
+        "cache_bytes": 71605603,
+        "frames": 12,
+        "bake": {
+          "data_s": 17.12,
+          "noise_s": 29.76
+        }
+      }
+    ],
+    "liquid_mesh": [
+      {
+        "resolution": 64,
+        "cells": 262144,
+        "peak_memory": 534700032,
+        "cache_bytes": 45675245,
+        "frames": 12,
+        "bake": {
+          "data_s": 10.55,
+          "mesh_s": 3.6
+        }
+      },
+      {
+        "resolution": 128,
+        "cells": 2097152,
+        "peak_memory": 2267242496,
+        "cache_bytes": 220028092,
+        "frames": 12,
+        "bake": {
+          "data_s": 63.88,
+          "mesh_s": 22.68
+        }
+      }
+    ]
+  }
+}

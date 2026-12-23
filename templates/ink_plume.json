@@ -1,0 +1,17 @@
+{
+  "grid": [192, 128],
+  "frames": 96,
+  "substeps": 2,
+  "seed": 7,
+  "vorticity": 0.12,
+  "buoyancy": 0.06,
+  "damping": 0.01,
+  "opacity": 2.2,
+  "background": "#0a0c11",
+  "colours": ["#2fd3c4", "#ff6a3d"],
+  "obstacles": [{"shape": "disc", "centre": [0.5, 0.42], "radius": 0.085}],
+  "emitters": [
+    {"shape": "disc", "centre": [0.42, 0.9], "radius": 0.045, "velocity": [0.15, -2.6], "jitter": 0.25, "amount": 1.0, "channel": 0, "stop": 70},
+    {"shape": "disc", "centre": [0.6, 0.93], "radius": 0.035, "velocity": [-0.2, -2.3], "jitter": 0.25, "amount": 1.0, "channel": 1, "start": 8, "stop": 70}
+  ]
+}

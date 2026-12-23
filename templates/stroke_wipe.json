@@ -1,0 +1,15 @@
+{
+  "grid": [192, 108],
+  "frames": 48,
+  "substeps": 3,
+  "seed": 3,
+  "vorticity": 0.1,
+  "damping": 0.02,
+  "opacity": 2.8,
+  "background": "#f4f1ea",
+  "colours": ["#14213d", "#fca311"],
+  "emitters": [
+    {"shape": "disc", "centre": [[0, [0.06, 0.62]], [14, [0.4, 0.4]], [28, [0.94, 0.55]]], "radius": 0.075, "velocity": [[0, [2.2, -1.1]], [14, [2.6, 0.2]], [28, [1.8, 0.8]]], "amount": 1.0, "channel": 0, "stop": 29},
+    {"shape": "disc", "centre": [[4, [0.06, 0.74]], [18, [0.42, 0.53]], [32, [0.94, 0.68]]], "radius": 0.03, "velocity": [[4, [2.0, -1.0]], [18, [2.4, 0.2]], [32, [1.6, 0.7]]], "amount": 1.0, "channel": 1, "start": 4, "stop": 33}
+  ]
+}

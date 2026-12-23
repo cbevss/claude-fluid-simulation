@@ -1,0 +1,21 @@
+{
+  "name": "smoke_plume",
+  "type": "GAS",
+  "fps": 24,
+  "frames": [1, 36],
+  "domain": {
+    "size": [2.0, 2.0, 3.0],
+    "location": [0, 0, 1.5],
+    "settings": {"vorticity": 0.15, "alpha": 1.0, "beta": 1.5, "use_dissolve_smoke": true, "dissolve_speed": 60}
+  },
+  "flows": [
+    {"name": "source", "shape": "sphere", "size": [0.45, 0.45, 0.3], "location": [0, 0, 0.3],
+     "settings": {"flow_type": "SMOKE", "flow_behavior": "INFLOW", "density": 1.0, "temperature": 1.0,
+                  "use_initial_velocity": true, "velocity_coord": [0, 0, 1.2], "subframes": 2, "surface_distance": 1.0, "volume_density": 1.0}}
+  ],
+  "effectors": [
+    {"name": "baffle", "shape": "sphere", "size": [0.55, 0.55, 0.3], "location": [0.18, 0, 1.45], "settings": {}}
+  ],
+  "camera": {"location": [0, -7.2, 1.7], "target": [0, 0, 1.45], "lens": 60},
+  "look": {"color": [0.8, 0.82, 0.85], "density": 12.0, "anisotropy": 0.3}
+}
